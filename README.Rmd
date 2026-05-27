@@ -16,6 +16,7 @@ knitr::opts_chunk$set(
 # slackapi2
 
 <!-- badges: start -->
+[![Codecov test coverage](https://codecov.io/gh/api2r/slackapi2/graph/badge.svg)](https://app.codecov.io/gh/api2r/slackapi2)
 <!-- badges: end -->
 
 A client to interact with the 'Slack Web API' <https://api.slack.com/web>. The 'Slack Web API' is an interface for querying information from and enacting change in a 'Slack' workspace.
