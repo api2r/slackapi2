@@ -15,3 +15,5 @@ Encoding: UTF-8
 Language: en-US
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0
+URL: https://github.com/api2r/slackapi2
+BugReports: https://github.com/api2r/slackapi2/issues
